@@ -1,4 +1,4 @@
-## About Madeleine (M3)
+## About Madeleine (they/she)
 Broadly experienced across politics in research, data analytics, direct mail, and digital marketing; committed to data for social good and serving the public interest. Currently researching transphobia in the news (looking at you Bezos...) with UCSD's [MACROLab](https://macrolab.ucsd.edu/).
 
 Previously employed at the American Civil Liberties Union, Atlantic Council's Digital Forensic Research Lab, and Winning Mark - looking where to work next come June 2027! 
