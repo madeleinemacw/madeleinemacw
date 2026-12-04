@@ -1,6 +1,7 @@
 ## About Madeleine (M3)
-Broadly experienced across politics in research, data analytics, direct mail, and digital marketing; Committed to data for social good and serving the public interest.
-Previous work at the American Civil Liberties Union, Atlantic Council's Digital Forensic Research Lab, and Winning Mark.
+Broadly experienced across politics in research, data analytics, direct mail, and digital marketing; committed to data for social good and serving the public interest.
+
+Previously at the American Civil Liberties Union, Atlantic Council's Digital Forensic Research Lab, and Winning Mark.
 
 <!--
 **madeleinemacw/madeleinemacw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
