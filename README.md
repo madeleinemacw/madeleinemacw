@@ -1,5 +1,5 @@
 ## About Madeleine (M3)
-Broadly experienced across politics in research, data analytics, direct mail, and digital marketing; committed to data for social good and serving the public interest.
+Broadly experienced across politics in research, data analytics, direct mail, and digital marketing; committed to data for social good and serving the public interest. Currently researching transphobia in the news (looking at you Bezos, buddy...).
 
 Previously at the American Civil Liberties Union, Atlantic Council's Digital Forensic Research Lab, and Winning Mark.
 
